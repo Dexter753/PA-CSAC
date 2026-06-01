@@ -1,0 +1,155 @@
+================================================================================
+🚀 交通流概率预测实验执行报告
+📅 执行时间: 2026-04-19 09:58:22
+================================================================================
+
+[Step 1] ✅ 开始车辆数据 ID 划分 (防止泄露)
+
+📊 数据-代码匹配检查:
+----------------------------------------
+   总车辆数                     : 110
+   满足最小长度车辆数                : 110
+   最小长度要求(步)                : 25
+   每车长度范围                   : 70~70
+   主时间步差(Timestamp)         : 10
+   时间步一致性                   : 100.0%
+   配置窗口(步)                  : LB=10, GAP=5, H=10
+   时间解释                     : 检测到主差值=10，通常对应 10帧=1秒（每行=1秒）
+----------------------------------------
+[Step 1.1] ✅ 检测到速度范围较高 (vmax=54.38)，按 ft/s 处理并转换为 m/s；已完成速度列单位转换为 m/s
+
+📊 速度单位检查:
+----------------------------------------
+   检测结果                     : ft/s
+   训练使用单位                   : m/s
+   Flow_Speed范围(m/s)        : 3.414 ~ 12.869
+   Velocity范围(m/s)          : 0.000 ~ 16.575
+----------------------------------------
+
+📊 车辆划分统计:
+----------------------------------------
+   总车辆数                     : 110
+   训练集车辆                    : 77
+   验证集车辆                    : 16
+   测试集车辆                    : 17
+----------------------------------------
+[Step 2] ✅ 开始按车辆轨迹收集样本 (1Hz采样)
+
+📊 样本规模统计:
+----------------------------------------
+   训练样本数                    : 3542
+   验证样本数                    : 736
+   测试样本数                    : 782
+   特征维度                     : 4
+   预测步长                     : 10
+----------------------------------------
+[Step 3] ✅ 标准化完成并转换为 Tensor
+[Step 4] ✅ 启动 Optuna 超参数搜索 (共 8 轮)
+
+📊 最优超参数结果:
+----------------------------------------
+   d_model                  : 128
+   num_layers               : 2
+   num_heads                : 2
+   dropout                  : 0.19783155035026406
+   lr                       : 9.4604921124265e-05
+   weight_decay             : 3.465114316760271e-05
+----------------------------------------
+[Step 5] ✅ 开始最终模型训练 (TFG=False, MSTA=False, GMH=True)
+
+📊 过拟合诊断:
+----------------------------------------
+   最佳轮次                     : 15
+   最佳轮训练损失                  : 0.170542
+   最佳轮验证损失                  : 0.267420
+   泛化间隙(val-train)          : 0.096878
+   过拟合风险                    : True
+----------------------------------------
+[Step 5] ✅ 最终模型训练完成并保存
+[Step 6] ✅ 执行模型评估与概率可视化
+
+📊 模型性能核心指标:
+----------------------------------------
+   t+1s Flow RMSE           : 0.5717
+   t+1s Flow MAE            : 0.4317
+   t+1s Flow R2             : 0.9459
+   t+1s Velocity RMSE       : 0.7096
+   t+1s Velocity MAE        : 0.5559
+   t+1s Velocity R2         : 0.9665
+   t+2s Flow RMSE           : 0.5676
+   t+2s Flow MAE            : 0.4248
+   t+2s Flow R2             : 0.9470
+   t+2s Velocity RMSE       : 0.7958
+   t+2s Velocity MAE        : 0.6237
+   t+2s Velocity R2         : 0.9582
+   t+3s Flow RMSE           : 0.6365
+   t+3s Flow MAE            : 0.4888
+   t+3s Flow R2             : 0.9338
+   t+3s Velocity RMSE       : 0.8314
+   t+3s Velocity MAE        : 0.6629
+   t+3s Velocity R2         : 0.9548
+   t+4s Flow RMSE           : 0.6267
+   t+4s Flow MAE            : 0.4781
+   t+4s Flow R2             : 0.9362
+   t+4s Velocity RMSE       : 0.8832
+   t+4s Velocity MAE        : 0.6858
+   t+4s Velocity R2         : 0.9495
+   t+5s Flow RMSE           : 0.6831
+   t+5s Flow MAE            : 0.5296
+   t+5s Flow R2             : 0.9245
+   t+5s Velocity RMSE       : 0.8370
+   t+5s Velocity MAE        : 0.6521
+   t+5s Velocity R2         : 0.9550
+   t+6s Flow RMSE           : 0.6896
+   t+6s Flow MAE            : 0.5236
+   t+6s Flow R2             : 0.9232
+   t+6s Velocity RMSE       : 0.9097
+   t+6s Velocity MAE        : 0.7009
+   t+6s Velocity R2         : 0.9473
+   t+7s Flow RMSE           : 0.6802
+   t+7s Flow MAE            : 0.5154
+   t+7s Flow R2             : 0.9254
+   t+7s Velocity RMSE       : 0.9325
+   t+7s Velocity MAE        : 0.7266
+   t+7s Velocity R2         : 0.9451
+   t+8s Flow RMSE           : 0.6954
+   t+8s Flow MAE            : 0.5392
+   t+8s Flow R2             : 0.9222
+   t+8s Velocity RMSE       : 0.9647
+   t+8s Velocity MAE        : 0.7440
+   t+8s Velocity R2         : 0.9416
+   t+9s Flow RMSE           : 0.7171
+   t+9s Flow MAE            : 0.5532
+   t+9s Flow R2             : 0.9174
+   t+9s Velocity RMSE       : 1.0119
+   t+9s Velocity MAE        : 0.7714
+   t+9s Velocity R2         : 0.9361
+   t+10s Flow RMSE          : 0.7073
+   t+10s Flow MAE           : 0.5379
+   t+10s Flow R2            : 0.9199
+   t+10s Velocity RMSE      : 1.0345
+   t+10s Velocity MAE       : 0.7755
+   t+10s Velocity R2        : 0.9335
+   Velocity 95% CI Coverage : 0.9671
+   Velocity 95% CI Avg Width: 4.2398
+----------------------------------------
+
+📊 预测风险诊断:
+----------------------------------------
+   CI校准性                    : 合理
+   CI覆盖率                    : 0.9671
+   CI平均宽度(m/s)              : 4.2398
+   MAPE风险                   : 可接受
+   MAPE(%)                  : 18.40
+----------------------------------------
+[Step 6] ✅ 可视化图片已生成 (probabilistic_velocity_t*.png)
+[Step 6.5] ✅ PCC-RL数据集已导出: 1190条记录, 17辆车 → pcc_rl_prediction_dataset.csv
+[Step 7] ✅ 开始 MIN_GAP 网格实验: [5, 6, 7]
+[Step 7] ✅ MIN_GAP 网格实验完成，结果已保存到 min_gap_grid_experiment.csv
+[Step 8] ✅ 开始插件消融实验（独立超参搜索模式）
+[Step 8] ✅ 消融实验完成，结果已保存到 ablation_experiment.csv (含多维指标)
+[Step 9] ✅ 论文结果表已导出: paper_step_metrics.csv / paper_average_metrics.csv / paper_ablation_summary.csv / paper_probabilistic_quality.csv
+
+🎉 [所有任务已成功完成! 总耗时: 139.11 分钟]
+
+报告已保存至: I:\资源汇总\强化学习车队节能控制项目-python\experiment_summary_report.txt

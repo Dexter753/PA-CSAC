@@ -1,0 +1,82 @@
+文件整理报告 - 2026-04-22 15:37:56
+
+成功: 64 个
+  主文件: transformer_traffic_predict_optimized.py -> algos\PA_CSAC\prediction\transformer_traffic_predict_optimized.py
+  主文件: Zong_B_length_70.csv -> algos\PA_CSAC\prediction\data\Zong_B_length_70.csv
+  CSV: differential_noise_optimization_results.csv -> algos\PA_CSAC\prediction\results\csv\differential_noise_optimization_results.csv
+  CSV: filtered_vehicles_info.csv -> algos\PA_CSAC\prediction\results\csv\filtered_vehicles_info.csv
+  CSV: vehicle_prediction_info.csv -> algos\PA_CSAC\prediction\results\csv\vehicle_prediction_info.csv
+  CSV: consistent_length_prediction_results.csv -> algos\PA_CSAC\prediction\results\csv\consistent_length_prediction_results.csv
+  CSV: enhanced_mlp_detailed_prediction_results.csv -> algos\PA_CSAC\prediction\results\csv\enhanced_mlp_detailed_prediction_results.csv
+  CSV: enhanced_mlp_detailed_prediction_results1.csv -> algos\PA_CSAC\prediction\results\csv\enhanced_mlp_detailed_prediction_results1.csv
+  CSV: min_gap_grid_experiment.csv -> algos\PA_CSAC\prediction\results\csv\min_gap_grid_experiment.csv
+  CSV: ablation_experiment.csv -> algos\PA_CSAC\prediction\results\csv\ablation_experiment.csv
+  CSV: paper_step_metrics.csv -> algos\PA_CSAC\prediction\results\csv\paper_step_metrics.csv
+  CSV: paper_average_metrics.csv -> algos\PA_CSAC\prediction\results\csv\paper_average_metrics.csv
+  CSV: paper_baseline_comparison.csv -> algos\PA_CSAC\prediction\results\csv\paper_baseline_comparison.csv
+  CSV: paper_ablation_summary.csv -> algos\PA_CSAC\prediction\results\csv\paper_ablation_summary.csv
+  CSV: paper_min_gap_summary.csv -> algos\PA_CSAC\prediction\results\csv\paper_min_gap_summary.csv
+  CSV: paper_probabilistic_quality.csv -> algos\PA_CSAC\prediction\results\csv\paper_probabilistic_quality.csv
+  CSV: pcc_rl_prediction_dataset.csv -> algos\PA_CSAC\prediction\results\csv\pcc_rl_prediction_dataset.csv
+  CSV: prediction_features_importance_ranking.csv -> algos\PA_CSAC\prediction\results\csv\prediction_features_importance_ranking.csv
+  CSV: prediction_features_step_energy_correlation.csv -> algos\PA_CSAC\prediction\results\csv\prediction_features_step_energy_correlation.csv
+  CSV: prediction_features_total_energy_correlation.csv -> algos\PA_CSAC\prediction\results\csv\prediction_features_total_energy_correlation.csv
+  CSV: transformer_detailed_prediction_results.csv -> algos\PA_CSAC\prediction\results\csv\transformer_detailed_prediction_results.csv
+  CSV: transformer_detailed_prediction_results_processed.csv -> algos\PA_CSAC\prediction\results\csv\transformer_detailed_prediction_results_processed.csv
+  CSV: transformer_prediction_results.csv -> algos\PA_CSAC\prediction\results\csv\transformer_prediction_results.csv
+  CSV: model_performance_comparison.csv -> algos\PA_CSAC\prediction\results\csv\model_performance_comparison.csv
+  CSV: training_history.csv -> algos\PA_CSAC\prediction\results\csv\training_history.csv
+  CSV: computational_efficiency_comparison.csv -> algos\PA_CSAC\prediction\results\csv\computational_efficiency_comparison.csv
+  CSV: detailed_computational_efficiency.csv -> algos\PA_CSAC\prediction\results\csv\detailed_computational_efficiency.csv
+  CSV: comprehensive_model_comparison.csv -> algos\PA_CSAC\prediction\results\csv\comprehensive_model_comparison.csv
+  CSV: training_performance_monitor.csv -> algos\PA_CSAC\prediction\results\csv\training_performance_monitor.csv
+  图片: data_leakage_detection_flowchart.png -> algos\PA_CSAC\prediction\results\figures\data_leakage\data_leakage_detection_flowchart.png
+  图片: correlation_distribution_histogram.png -> algos\PA_CSAC\prediction\results\figures\data_leakage\correlation_distribution_histogram.png
+  图片: time_interval_constraint_illustration.png -> algos\PA_CSAC\prediction\results\figures\data_leakage\time_interval_constraint_illustration.png
+  图片: performance_metrics_comparison.png -> algos\PA_CSAC\prediction\results\figures\data_leakage\performance_metrics_comparison.png
+  图片: generalization_capability_radar.png -> algos\PA_CSAC\prediction\results\figures\data_leakage\generalization_capability_radar.png
+  图片: correlation_changes_training.png -> algos\PA_CSAC\prediction\results\figures\data_leakage\correlation_changes_training.png
+  图片: correlation_heatmap.png -> algos\PA_CSAC\prediction\results\figures\data_leakage\correlation_heatmap.png
+  图片: training_validation_loss.png -> algos\PA_CSAC\prediction\results\figures\training\training_validation_loss.png
+  图片: r2_score_comparison.png -> algos\PA_CSAC\prediction\results\figures\training\r2_score_comparison.png
+  图片: velocity_prediction_comparison_t4.png -> algos\PA_CSAC\prediction\results\figures\prediction\velocity_prediction_comparison_t4.png
+  图片: velocity_prediction_comparison_t5.png -> algos\PA_CSAC\prediction\results\figures\prediction\velocity_prediction_comparison_t5.png
+  图片: velocity_prediction_comparison_t6.png -> algos\PA_CSAC\prediction\results\figures\prediction\velocity_prediction_comparison_t6.png
+  图片: probabilistic_velocity_t1.png -> algos\PA_CSAC\prediction\results\figures\probabilistic\probabilistic_velocity_t1.png
+  图片: probabilistic_velocity_t2.png -> algos\PA_CSAC\prediction\results\figures\probabilistic\probabilistic_velocity_t2.png
+  图片: probabilistic_velocity_t3.png -> algos\PA_CSAC\prediction\results\figures\probabilistic\probabilistic_velocity_t3.png
+  图片: probabilistic_velocity_t4.png -> algos\PA_CSAC\prediction\results\figures\probabilistic\probabilistic_velocity_t4.png
+  图片: probabilistic_velocity_t5.png -> algos\PA_CSAC\prediction\results\figures\probabilistic\probabilistic_velocity_t5.png
+  图片: probabilistic_velocity_t6.png -> algos\PA_CSAC\prediction\results\figures\probabilistic\probabilistic_velocity_t6.png
+  图片: probabilistic_velocity_t7.png -> algos\PA_CSAC\prediction\results\figures\probabilistic\probabilistic_velocity_t7.png
+  图片: probabilistic_velocity_t8.png -> algos\PA_CSAC\prediction\results\figures\probabilistic\probabilistic_velocity_t8.png
+  图片: probabilistic_velocity_t9.png -> algos\PA_CSAC\prediction\results\figures\probabilistic\probabilistic_velocity_t9.png
+  图片: probabilistic_velocity_t10.png -> algos\PA_CSAC\prediction\results\figures\probabilistic\probabilistic_velocity_t10.png
+  图片: reliability_diagram.png -> algos\PA_CSAC\prediction\results\figures\probabilistic\reliability_diagram.png
+  图片: error_distribution_analysis.png -> algos\PA_CSAC\prediction\results\figures\probabilistic\error_distribution_analysis.png
+  图片: hyperparameter_3d_scatter3d.png -> algos\PA_CSAC\prediction\results\figures\optimization\hyperparameter_3d_scatter3d.png
+  图片: hyperparameter_3d_surface3d.png -> algos\PA_CSAC\prediction\results\figures\optimization\hyperparameter_3d_surface3d.png
+  图片: hyperparameter_3d_distribution.png -> algos\PA_CSAC\prediction\results\figures\optimization\hyperparameter_3d_distribution.png
+  图片: hyperparameter_3d_optimization_history.png -> algos\PA_CSAC\prediction\results\figures\optimization\hyperparameter_3d_optimization_history.png
+  图片: hyperparameter_sensitivity.png -> algos\PA_CSAC\prediction\results\figures\optimization\hyperparameter_sensitivity.png
+  文件: pcc_probabilistic_transformer.pth -> algos\PA_CSAC\prediction\results\models\pcc_probabilistic_transformer.pth
+  文件: innovative_transformer_model.pth -> algos\PA_CSAC\prediction\results\models\innovative_transformer_model.pth
+  文件: optimized_transformer_model.pth -> algos\PA_CSAC\prediction\results\models\optimized_transformer_model.pth
+  文件: terminal_output.txt -> algos\PA_CSAC\prediction\logs\terminal_output.txt
+  文件: experiment_summary_report.txt -> algos\PA_CSAC\prediction\logs\experiment_summary_report.txt
+  文件: attention_analysis_results.json -> algos\PA_CSAC\prediction\logs\attention_analysis_results.json
+
+失败: 13 个
+  未找到: detection_statistics.png
+  未找到: learning_rate_schedule.png
+  未找到: rmse_comparison.png
+  未找到: velocity_prediction_comparison_t1.png
+  未找到: velocity_prediction_comparison_t2.png
+  未找到: velocity_prediction_comparison_t3.png
+  未找到: flow_prediction_comparison_t1.png
+  未找到: flow_prediction_comparison_t2.png
+  未找到: flow_prediction_comparison_t3.png
+  未找到: flow_prediction_comparison_t4.png
+  未找到: flow_prediction_comparison_t5.png
+  未找到: flow_prediction_comparison_t6.png
+  未找到: attention_patterns_analysis.png
